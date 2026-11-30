@@ -10,8 +10,18 @@ At **YAS Tanzania**, I help colleagues restore VPN access, troubleshoot Windows 
 >
 > ![Signal Trace — following a packet to find a default gateway fault](./leora-signal-trace.gif)
 
-Where I’ve worked
-| Organization | Role | What I work on |
-|---|---|---|
-| **YAS Tanzania** | IT Support | Troubleshoot LAN and VPN connectivity, support Windows endpoint security, and diagnose printer and hardware faults. |
-| **EnterSoft Systems Ltd** | Software Developer | Developed web applications and websites, configured networks, and supported servers and hosting for clients. |
+## 💼 Where I’ve worked
+
+![Supporting networks and VPN servers. Building applications for clients.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1700&pause=2600&color=17D9F9&background=00072D&vCenter=true&width=520&height=48&lines=Supporting+networks+and+VPN+servers;Building+applications+for+clients)
+
+### YAS Tanzania · IT Support
+**Current role** · `Networking` `VPN servers` `Endpoint security`
+
+I support VPN servers and help staff regain access when a connection or sign-in fails. My day-to-day work also covers LAN connectivity, Windows endpoint security, printers, and hardware.
+
+---
+
+### EnterSoft Systems Ltd · Software Developer
+**Previous role** · `Web applications` `Systems integration` `Client delivery`
+
+I worked with clients to understand their requirements, then built, tested, and handed over custom web applications. I also advised clients on how to integrate those applications into their existing systems.
