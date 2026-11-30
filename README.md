@@ -8,4 +8,4 @@ At **YAS Tanzania**, I help colleagues restore VPN access, troubleshoot Windows 
 > I use **Cisco Packet Tracer** to explore the connectivity questions I encounter in IT support. As part of my **CCNA studies**, I follow packets from a laptop to its gateway and across VLANs to see how each routing decision affects the journey.
 
 >
-> 🎬 [Watch Field Notes: Troubleshooting a default gateway (20 seconds)](./field-notes.mp4)
+> ![Signal Trace — following a packet to find a default gateway fault](./leora-signal-trace.gif)
