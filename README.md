@@ -14,14 +14,11 @@ At **YAS Tanzania**, I help colleagues restore VPN access, troubleshoot Windows 
 
 ![Supporting networks and VPN servers. Building applications for clients.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1700&pause=2600&color=17D9F9&background=00072D&vCenter=true&width=520&height=48&lines=Supporting+networks+and+VPN+servers;Building+applications+for+clients)
 
-### YAS Tanzania · IT Support
-**Current role** · `Networking` `VPN servers` `Endpoint security`
+## 💼 Professional experience
 
-I support VPN servers and help staff regain access when a connection or sign-in fails. My day-to-day work also covers LAN connectivity, Windows endpoint security, printers, and hardware.
+![Network support and software development](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1600&pause=2400&color=17D9F9&background=00072D&vCenter=true&width=480&height=48&lines=Network+support;Software+development)
 
----
-
-### EnterSoft Systems Ltd · Software Developer
-**Previous role** · `Web applications` `Systems integration` `Client delivery`
-
-I worked with clients to understand their requirements, then built, tested, and handed over custom web applications. I also advised clients on how to integrate those applications into their existing systems.
+| Organization & role | My work |
+|---|---|
+| **YAS Tanzania** · IT Support | Support VPN servers, troubleshoot remote access and LAN connectivity, and resolve Windows endpoint, printer, and hardware issues. |
+| **EnterSoft Systems Ltd** · Software Developer | Gathered client requirements, developed and tested custom web applications, and guided clients through integration and handover. |
