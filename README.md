@@ -25,3 +25,11 @@ I support VPN servers and help staff regain access when a connection or sign-in 
 **Previous role** · `Web applications` `Systems integration` `Client delivery`
 
 I worked with clients to understand their requirements, then built, tested, and handed over custom web applications. I also advised clients on how to integrate those applications into their existing systems.
+
+Tools in practice
+| Area | Tools | How I use them |
+|---|---|---|
+| Network troubleshooting | Cisco AnyConnect, Windows network commands | Trace VPN connection failures and check whether a device can reach its gateway. |
+| Networking labs | Cisco Packet Tracer | Practice VLANs and routing, then follow a packet across networks. |
+| Windows support | Active Directory, BitLocker | Check account status when sign-in fails and verify device encryption. |
+| Web development | PHP, Python, Laravel, Django | Build web applications and continue developing my software skills. |
