@@ -6,3 +6,6 @@ At **YAS Tanzania**, I help colleagues restore VPN access, troubleshoot Windows 
 > ![Where does the connection break?](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&repeat=false&color=3985CA&width=425&height=36&lines=Where+does+the+connection+break%3F)
 >
 > I use **Cisco Packet Tracer** to explore the connectivity questions I encounter in IT support. As part of my **CCNA studies**, I follow packets from a laptop to its gateway and across VLANs to see how each routing decision affects the journey.
+
+>
+> 🎬 [Watch Field Notes: Troubleshooting a default gateway (20 seconds)](./field-notes.mp4)
