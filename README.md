@@ -42,3 +42,12 @@ I worked with clients to understand their requirements, then built, tested, and 
 A laptop can reach its printer, but the server won’t reply. Investigate six simulated network faults, test your diagnosis, and see whether your fix restores connectivity.
 
 [▶ Launch the interactive lab](https://marcohelman.github.io/default-gateway-lab/signal-trace-engineering/)
+
+
+### House Lines · Four-Floor Office Network
+
+Why can someone still print upstairs when the connection downstairs fails?
+Explore six animated office-network scenarios. Pause a packet mid-hop,
+replay the explanation, and follow requests and replies across floors.
+
+[▶ Explore the office network](https://marcohelman.github.io/four-floor-office-network/)
