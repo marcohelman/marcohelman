@@ -26,7 +26,8 @@ I support VPN servers and help staff regain access when a connection or sign-in 
 
 I worked with clients to understand their requirements, then built, tested, and handed over custom web applications. I also advised clients on how to integrate those applications into their existing systems.
 
-Tools in practice
+## Networking, Endpoint Security & Web Development
+
 | Area | Tools | How I use them |
 |---|---|---|
 | Network troubleshooting | Cisco AnyConnect, Windows network commands | Trace VPN connection failures and check whether a device can reach its gateway. |
