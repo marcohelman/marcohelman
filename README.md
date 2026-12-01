@@ -34,3 +34,11 @@ I worked with clients to understand their requirements, then built, tested, and 
 | Networking labs | Cisco Packet Tracer | Practice VLANs and routing, then follow a packet across networks. |
 | Windows support | Active Directory, BitLocker | Check account status when sign-in fails and verify device encryption. |
 | Web development | PHP, Python, Laravel, Django | Build web applications and continue developing my software skills. |
+
+## Featured Projects
+
+### Signal Trace · Branch Network Lab
+
+A laptop can reach its printer, but the server won’t reply. Investigate six simulated network faults, test your diagnosis, and see whether your fix restores connectivity.
+
+[▶ Launch the interactive lab](https://marcohelman.github.io/default-gateway-lab/signal-trace-engineering/)
