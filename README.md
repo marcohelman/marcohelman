@@ -51,3 +51,10 @@ Explore six animated office-network scenarios. Pause a packet mid-hop,
 replay the explanation, and follow requests and replies across floors.
 
 [▶ Explore the office network](https://marcohelman.github.io/four-floor-office-network/)
+
+
+### MEWATA · Medical Women Association of Tanzania
+
+I built the MEWATA website while working as a software developer at **EnterSoft Systems Ltd**.
+
+[▶ Visit the MEWATA website](https://mewata.or.tz/)
