@@ -50,4 +50,4 @@ Why can someone still print upstairs when the connection downstairs fails?
 Explore six animated office-network scenarios. Pause a packet mid-hop,
 replay the explanation, and follow requests and replies across floors.
 
-[▶ Explore the office network]([https://marcohelman.github.io/four-floor-office-network/](https://github.com/marcohelman/four-floor-office-network))
+[▶ Explore the office network](https://marcohelman.github.io/four-floor-office-network/)
